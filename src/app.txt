@@ -1,0 +1,272 @@
+import { BrowserRouter, Routes, Route, NavLink } from 'react-router-dom';
+import heroImg from './assets/1.png';
+import './App.css';
+
+function Home() {
+  return (
+    <section className="hero-wrap">
+      <div className="hero-inner hero-grid">
+        <div className="hero-text">
+          <span className="pill-badge">
+            ✦ EUC Support • Cloud &amp; Network Path • MCA Student
+          </span>
+
+          <h1 className="hero-title">
+            Hi, I'm <span> Jayesh Salve</span>.
+          </h1>
+
+          <p className="hero-desc">
+            End-User Computing support engineer with banking experience across
+            HDFC and YBL, building toward cloud infrastructure and resilient
+            network architectures while pursuing an MCA.
+          </p>
+
+          <div className="cta-row">
+            <NavLink to="/projects" className="btn-gold">
+              Cloud &amp; Network Roadmap →
+            </NavLink>
+            <NavLink to="/skills" className="btn-mint">
+              Technical Stack
+            </NavLink>
+          </div>
+
+          <div className="stats-bar">
+            <div>
+              <strong>HDFC &amp; YBL</strong>
+              <span>EUC Operations</span>
+            </div>
+            <div>
+              <strong>Cloud+Net</strong>
+              <span>Network Security</span>
+            </div>
+            <div>
+              <strong>MCA</strong>
+              <span>In Progress</span>
+            </div>
+          </div>
+        </div>
+
+        <div className="hero-visual">
+          <img
+            src={heroImg}
+            alt="Cloud network security infrastructure connecting endpoints, security shield, servers, and databases"
+            className="hero-graphic"
+          />
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function About() {
+  return (
+    <section className="subpage">
+      <h1>About Me</h1>
+      <p className="subpage-lead">
+        Banking EUC support experience in Mumbai and a clear shift into cloud
+        and network engineering.
+      </p>
+
+      <div className="panel">
+        <h2>Experience &amp; Direction</h2>
+        <p>
+          From April 2025 to October 2026, I worked as a Jr. Tech Ops Engineer
+          with Anunta Technology Management Services supporting EUC operations
+          for HDFC and YBL (YES BANK). My responsibilities covered end-user
+          incident handling, VVIP and Treasury support at HDFC Bank,
+          non-compliance asset recovery, SLA tracking via ServiceNow and Service
+          Manager, and endpoint policy/connectivity troubleshooting.
+        </p>
+        <p>
+          With a Diploma in Cloud Computing from Jetking Infotrain Ltd., a B.Com
+          degree (2025), and ongoing MCA coursework, my goal is to grow from
+          EUC operations into cloud architecture, hybrid connectivity, and
+          resilient network mesh design.
+        </p>
+      </div>
+
+      <div className="three-col">
+        <div className="tile">
+          <h3>EUC Experience</h3>
+          <p>HDFC &amp; YBL support, asset compliance, SLA &amp; L3 escalations</p>
+        </div>
+        <div className="tile">
+          <h3>Future Direction</h3>
+          <p>Cloud infrastructure, routing/switching, and network mesh design</p>
+        </div>
+        <div className="tile">
+          <h3>Academic Base</h3>
+          <p>MCA (Exp. 2028) • Diploma in Cloud Computing • B.Com (2025)</p>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function Skills() {
+  const groups = [
+    {
+      title: 'EUC & Endpoint Management',
+      list: ['SCCM', 'Microsoft Intune', 'IBM BigFix', 'Endpoint Troubleshooting', 'Asset Compliance', 'Basic Linux']
+    },
+    {
+      title: 'Networking',
+      list: ['TCP/IP', 'DNS and DHCP', 'LAN and WAN Fundamentals', 'Wi-Fi Troubleshooting', 'Routing and Switching Fundamentals', 'Network Connectivity Troubleshooting']
+    },
+    {
+      title: 'Cloud Computing',
+      list: ['Cloud Computing Fundamentals', 'Cloud Infrastructure Concepts', 'Virtual Networks', 'VPC Fundamentals', 'Hybrid Cloud Concepts', 'Cloud Networking']
+    },
+    {
+      title: 'Security & Access Management',
+      list: ['Zscaler', 'Data Loss Prevention (DLP)', 'Cisco AnyConnect', 'BitLocker', 'TPM', 'Endpoint Security']
+    },
+    {
+      title: 'ITSM & Enterprise Support',
+      list: ['ServiceNow', 'Service Manager', 'Incident Management', 'SLA Tracking', 'Service Request Management', 'L3 Escalation Coordination']
+    },
+    {
+      title: 'Virtualization & Network Tools',
+      list: ['VMware', 'VirtualBox', 'Wireshark', 'Nmap', 'Linux Command Line', 'Network Diagnostics']
+    }
+  ];
+
+  return (
+    <section className="subpage">
+      <h1>Skills</h1>
+      <p className="subpage-lead">
+        Current EUC and ITSM capabilities alongside networking and cloud lab tools.
+      </p>
+
+      <div className="three-col">
+        {groups.map((g) => (
+          <div className="tile" key={g.title}>
+            <h3>{g.title}</h3>
+            <ul className="plain-list">
+              {g.list.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
+    </section>
+  );
+}
+
+function Projects() {
+  const pillars = [
+    {
+      title: 'Enterprise EUC — HDFC & YBL',
+      summary:
+        'Supported EUC incident resolution, HDFC VVIP and Treasury environments, non-compliance asset recovery, and SLA-driven ticket workflows.',
+      stack: 'EUC Support • ServiceNow • Service Manager'
+    },
+    {
+      title: 'Access & Policy Enforcement',
+      summary:
+        'Worked with Zscaler, DLP, Cisco AnyConnect, BitLocker/TPM, and system diagnostics to keep user sessions secure and compliant.',
+      stack: 'Zscaler • DLP • Cisco AnyConnect'
+    },
+    {
+      title: 'Cloud & Network Mesh Target',
+      summary:
+        'Expanding into cloud VPC networking, multi-path mesh routing, packet analysis with Wireshark/Nmap, and automated infrastructure.',
+      stack: 'Cloud • Mesh Topology • TCP/IP • Wireshark'
+    }
+  ];
+
+  return (
+    <section className="subpage">
+      <h1>EUC Work &amp; Cloud Network Plan</h1>
+      <p className="subpage-lead">
+        How EUC operations connect into my future focus on cloud and network
+        mesh architecture.
+      </p>
+
+      <div className="three-col">
+        {pillars.map((p) => (
+          <div className="tile" key={p.title}>
+            <h3>{p.title}</h3>
+            <p>{p.summary}</p>
+            <span className="chip">{p.stack}</span>
+          </div>
+        ))}
+      </div>
+    </section>
+  );
+}
+
+function Contact() {
+  return (
+    <section className="subpage">
+      <h1>Contact</h1>
+      <p className="subpage-lead">
+        Based in Mumbai — open to EUC, cloud, and network engineering roles.
+      </p>
+
+      <div className="panel contact-box">
+        <h2>Jayesh Santosh Salve</h2>
+        <p>Mumbai, Maharashtra</p>
+        <p>+91 9967731164</p>
+        <p className="mail-text">jayesh.007salve@gmail.com</p>
+        <a href="mailto:jayesh.007salve@gmail.com" className="btn-gold">
+          Send Email
+        </a>
+      </div>
+    </section>
+  );
+}
+
+function NotFound() {
+  return (
+    <section className="subpage">
+      <h1>Page Not Found</h1>
+      <p className="subpage-lead">That route does not exist in this app.</p>
+      <div className="center-btn">
+        <NavLink to="/" className="btn-gold">
+          Back to Home
+        </NavLink>
+      </div>
+    </section>
+  );
+}
+
+function App() {
+  return (
+    <BrowserRouter>
+      <header className="top-bar">
+        <NavLink to="/" className="brand">
+          Jayesh<span>.</span>Portfolio
+        </NavLink>
+
+        <nav className="nav-links">
+          <NavLink to="/" end>
+            Home
+          </NavLink>
+          <NavLink to="/about">About</NavLink>
+          <NavLink to="/skills">Skills</NavLink>
+          <NavLink to="/projects">Cloud &amp; EUC</NavLink>
+          <NavLink to="/contact">Contact</NavLink>
+        </nav>
+      </header>
+
+      <main>
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/about" element={<About />} />
+          <Route path="/skills" element={<Skills />} />
+          <Route path="/projects" element={<Projects />} />
+          <Route path="/contact" element={<Contact />} />
+          <Route path="*" element={<NotFound />} />
+        </Routes>
+      </main>
+
+      <footer className="site-footer">
+        <p>Jayesh Santosh Salve • React Router SPA • © 2026</p>
+      </footer>
+    </BrowserRouter>
+  );
+}
+
+export default App;
