@@ -7,7 +7,7 @@ import {
   Link
 } from 'react-router-dom';
 import heroImg from './assets/1.png';
-import samplePdf from './assets/Jayesh_Salve_Resume.pdf';
+import samplePdf from './src/assets/Jayesh_Salve_Resume.pdf';
 import './App.css';
 
 const NAV_LINKS = [
