@@ -1,21 +1,11 @@
 import { useState } from 'react';
-import {
-  BrowserRouter,
-  Routes,
-  Route,
-  NavLink,
-  Link
-} from 'react-router-dom';
+import {BrowserRouter, Routes, Route, NavLink, Link} from 'react-router-dom';
 import heroImg from './assets/1.png';
 import samplePdf from './src/assets/Jayesh_Salve_Resume.pdf';
 import './App.css';
 
 const NAV_LINKS = [
-  ['Home', '/'],
-  ['About', '/about'],
-  ['Skills', '/skills'],
-  ['Projects', '/projects'],
-  ['Contact', '/contact']
+  ['Home', '/'], ['About', '/about'], ['Skills', '/skills'], ['Projects', '/projects'], ['Contact', '/contact']
 ];
 
 const SKILL_GROUPS = [
